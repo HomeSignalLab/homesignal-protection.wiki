@@ -1,8 +1,8 @@
-# 🛡️ Qolsys × Home Assistant
+# 🛡️ HomeSignal Lab · Qolsys × Home Assistant
 
 **Local control. Clear sensor status. A Protection view you can make your own.**
 
-📚 [Project & downloads](https://github.com/JJFMVD/qolsys-ha-protection) · 📥 [Import Protection](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/docs/DASHBOARD.md) · 🧰 [Troubleshooting](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/docs/TROUBLESHOOTING.md)
+📚 [Project & downloads](https://github.com/HomeSignalLab/qolsys-ha-protection) · 📥 [Import Protection](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/DASHBOARD.md) · 🧰 [Troubleshooting](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/TROUBLESHOOTING.md)
 
 This community guide uses the **EHylands Qolsys Panel integration** for local IQ Remote pairing. The dashboard is a separate portable package, with fictional examples and no private installation data.
 
@@ -58,7 +58,7 @@ Entity IDs are generated in each installation. The IDs in this repository are **
 
 ## 6. Verify first, then add Protection
 
-While disarmed, open and close a contact and compare the physical panel, HA entity and dashboard. Investigate discrepancies before trusting the UI. Only then import the [Protection view](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/docs/DASHBOARD.md).
+While disarmed, open and close a contact and compare the physical panel, HA entity and dashboard. Investigate discrepancies before trusting the UI. Only then import the [Protection view](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/DASHBOARD.md).
 
 An arm/disarm command affects a real alarm. Arrange an appropriate test window and coordinate with your monitoring provider before testing an armed system. Installation, entity mapping, previewing the card and running this repository's tests do not issue commands.
 
@@ -69,13 +69,13 @@ An arm/disarm command affects a real alarm. Arrange an appropriate test window a
 
 ## 📥 Bring Protection into your own HA
 
-Choose the [native dashboard](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/examples/native-dashboard.yaml) for built-in cards, or the [styled Protection dashboard](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/examples/protection-dashboard.yaml) plus its [JS resource](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/www/qolsys-protection-card.js). Replace every example entity ID with your own. Import into a **new** HA dashboard. The [full import guide](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/docs/DASHBOARD.md) includes an offline mapping generator.
+Choose the [native dashboard](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/examples/native-dashboard.yaml) for built-in cards, or the [styled Protection dashboard](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/examples/protection-dashboard.yaml) plus its [JS resource](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/www/qolsys-protection-card.js). Replace every example entity ID with your own. Import into a **new** HA dashboard. The [full import guide](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/DASHBOARD.md) includes an offline mapping generator.
 
 Battery percentages are shown only when actually reported. Missing/unknown sensors stay unknown, and arming/disarming uses HA's native alarm controls and configured PIN requirements. This package does not enable automatic bypass or emergency triggers.
 
 ## ✅ Before relying on it
 
-Follow the [verification checklist](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/docs/VERIFICATION.md) and [privacy guidance](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/docs/PRIVACY.md). Automated tests do not certify every physical panel or firmware. The preview is an illustration, not a live-house screenshot.
+Follow the [verification checklist](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/VERIFICATION.md) and [privacy guidance](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/PRIVACY.md). Automated tests do not certify every physical panel or firmware. The preview is an illustration, not a live-house screenshot.
 
 ## ☕ Support
 
