@@ -1,4 +1,4 @@
-# 🛡️ HomeSignal Lab · Qolsys × Home Assistant
+# 🛡️ HomeSignal Lab · Local panel setup
 
 **Local control. Clear sensor status. A Protection view you can make your own.**
 
@@ -7,6 +7,8 @@
 This community guide uses the **EHylands Qolsys Panel integration** for local IQ Remote pairing. The dashboard is a separate portable package, with fictional examples and no private installation data.
 
 ---
+
+> **Independent community project.** Not affiliated with, sponsored by, or endorsed by Qolsys, Johnson Controls, Home Assistant / the Open Home Foundation, or the upstream integration authors. Product names identify compatibility only.
 
 ## 🔌 Panel setup
 
@@ -80,3 +82,6 @@ Follow the [verification checklist](https://github.com/HomeSignalLab/qolsys-ha-p
 ## ☕ Support
 
 The guide and code are free. Optional support: [PayPal](https://paypal.me/mjgandhi).
+
+
+[Names, licensing and independence](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/LEGAL.md)
